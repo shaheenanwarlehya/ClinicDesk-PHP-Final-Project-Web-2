@@ -1,0 +1,8 @@
+config/database.php
+.env
+public/uploads/avatars/*
+!public/uploads/avatars/index.php
+public/uploads/doctor_photos/*
+!public/uploads/doctor_photos/index.php
+public/uploads/prescriptions/*
+!public/uploads/prescriptions/.htaccess
